@@ -1,10 +1,10 @@
 :root {
   color-scheme: light;
-  --paper: #f8f6f1;
-  --ink: #191714;
-  --muted: #6e685f;
-  --rule: #ddd8ce;
-  --accent: #a23f22;
+  --paper: #ffffff;
+  --ink: #111111;
+  --muted: #6a6a6a;
+  --rule: #e3e3e3;
+  --accent: #4a4a4a;
   --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
@@ -32,7 +32,7 @@ body {
 }
 
 ::selection {
-  background: #ead7cb;
+  background: #dcdcdc;
   color: var(--ink);
 }
 
@@ -94,7 +94,7 @@ a:focus-visible {
   border-radius: 50%;
   border: 1px solid rgba(25, 23, 20, 0.12);
   object-fit: cover;
-  filter: grayscale(12%);
+  filter: grayscale(100%);
 }
 
 .kicker {
@@ -183,7 +183,7 @@ h1 {
 }
 
 .jump a:hover {
-  color: var(--accent);
+  color: var(--ink);
 }
 
 .section {
@@ -324,7 +324,10 @@ h1 {
 }
 
 .meta a.repo:hover {
-  color: var(--accent);
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
 }
 
 .num {
@@ -343,7 +346,7 @@ h1 {
 }
 
 .status-open {
-  color: var(--accent);
+  color: var(--ink);
 }
 
 .status-closed {
@@ -358,7 +361,7 @@ h1 {
 }
 
 .title:hover {
-  color: var(--accent);
+  color: var(--ink);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
